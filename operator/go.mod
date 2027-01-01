@@ -2,7 +2,7 @@ module github.com/nebari-dev/nebari-apps-pack/operator
 
 go 1.26.1
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/go-logr/logr v1.4.4

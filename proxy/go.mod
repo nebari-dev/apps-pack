@@ -2,4 +2,4 @@ module github.com/nebari-dev/nebari-apps-pack/proxy
 
 go 1.26.1
 
-toolchain go1.27.3
+toolchain go1.27.5

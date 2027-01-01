@@ -16,7 +16,7 @@ dev = [
     "pytest>=8.3",
     "pytest-asyncio>=0.24",
     "ruff>=0.17,<0.18",
-    "mypy>=2.4,<2.5",
+    "mypy>=2.4,<2.6",
     # The tests run the MCP tools against the real apps-api in-process.
     "fastapi>=0.115",
     "python-multipart>=0.0.12",
